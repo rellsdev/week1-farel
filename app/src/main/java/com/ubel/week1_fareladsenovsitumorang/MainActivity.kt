@@ -33,7 +33,7 @@ class MainActivity : ComponentActivity() {
 @Composable
 fun Greeting(name: String, modifier: Modifier = Modifier) {
     Text(
-        text = "Hello $name!\nNIM: 103012500244",
+        text = "Nama: $name\nNIM: 103012500244",
         modifier = modifier
     )
 }
